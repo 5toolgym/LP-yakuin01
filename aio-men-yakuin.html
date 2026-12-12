@@ -31,7 +31,7 @@ a{color:#0F2A44}a:hover{color:#00777C}
 <header style="border-bottom:1px solid #E6EDF1;background:#fff">
 <div class="w" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px">
 <div style="font-weight:900;font-size:20px;letter-spacing:.02em">5toolgym <span style="font-size:13px;font-weight:700;color:#00777C">薬院店</span></div>
-<a class="btn" href="#trial" style="min-height:44px;font-size:14px;background:#0F2A44;color:#fff">体験を予約する</a>
+<a class="btn" href="#trial" data-pos="header" style="min-height:44px;font-size:14px;background:#0F2A44;color:#fff">体験を予約する</a>
 </div>
 </header>
 
@@ -49,10 +49,10 @@ a{color:#0F2A44}a:hover{color:#00777C}
 <div style="background:#fff;border-radius:10px;padding:12px;text-align:center;box-shadow:0 4px 14px rgba(15,42,68,.06)"><div style="font-size:12px;font-weight:700;color:#3A4A5A">体験90分</div><div style="font-size:24px;font-weight:900">5,500<span style="font-size:13px">円</span></div></div>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;max-width:540px">
-<a class="btn" href="https://instagram.kanzashi.com/l/1uyf95d0BYo/kirei?staffId=0&amp;couponId=418712" target="_blank" rel="noopener" data-gender="male" style="background:#0F2A44;color:#fff">体験を予約する</a>
+<a class="btn" href="https://instagram.kanzashi.com/l/1uyf95d0BYo/kirei?staffId=0&amp;couponId=418712" data-pos="fv" target="_blank" rel="noopener" data-gender="male" style="background:#0F2A44;color:#fff">体験を予約する</a>
 </div>
 <p style="margin:12px 0 0;font-size:13px;font-weight:700;color:#3A4A5A">税込｜各店 毎月5名まで｜薬院大通駅 徒歩2分</p>
-<a href="https://lin.ee/Y1P0dZl" target="_blank" rel="noopener" class="line-link" style="display:inline-block;margin-top:8px;font-size:14px;font-weight:700;text-underline-offset:4px">予約の前に、LINEで質問だけする →</a>
+<a href="https://lin.ee/Y1P0dZl" target="_blank" rel="noopener" class="line-link" data-pos="fv" style="display:inline-block;margin-top:8px;font-size:14px;font-weight:700;text-underline-offset:4px">予約の前に、LINEで質問だけする →</a>
 </div>
 <div style="flex:1 1 400px;min-width:0;position:relative;padding:24px 0 40px 24px">
 <img src="/images/aio-fv-men.webp" alt="トレーナーが腰の位置を確かめながら行うトレーニング" style="display:block;width:100%;max-width:440px;margin-left:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:16px;box-shadow:0 20px 48px rgba(15,42,68,.18)">
@@ -169,9 +169,9 @@ a{color:#0F2A44}a:hover{color:#00777C}
 <div style="font-size:48px;font-weight:900;margin:8px 0">5,500<span style="font-size:18px">円（税込）</span></div>
 <div style="font-size:13px;color:#D6E2EA;margin-bottom:20px">各店 毎月5名まで</div>
 <div style="display:flex;flex-direction:column;gap:10px">
-<a class="btn" href="https://instagram.kanzashi.com/l/1uyf95d0BYo/kirei?staffId=0&amp;couponId=418712" target="_blank" rel="noopener" data-gender="male" style="background:#00C4CC;color:#0F2A44">体験を予約する</a>
+<a class="btn" href="https://instagram.kanzashi.com/l/1uyf95d0BYo/kirei?staffId=0&amp;couponId=418712" data-pos="pricing" target="_blank" rel="noopener" data-gender="male" style="background:#00C4CC;color:#0F2A44">体験を予約する</a>
 </div>
-<a id="line" href="https://lin.ee/Y1P0dZl" target="_blank" rel="noopener" class="line-link" style="display:block;margin-top:14px;text-align:center;font-size:14px;font-weight:700;color:#fff;text-underline-offset:4px">予約の前に、LINEで質問だけする</a>
+<a id="line" href="https://lin.ee/Y1P0dZl" target="_blank" rel="noopener" class="line-link" data-pos="pricing" style="display:block;margin-top:14px;text-align:center;font-size:14px;font-weight:700;color:#fff;text-underline-offset:4px">予約の前に、LINEで質問だけする</a>
 </div>
 </div>
 </section>
@@ -181,8 +181,29 @@ a{color:#0F2A44}a:hover{color:#00777C}
 </footer>
 </div>
 <script>
-document.querySelectorAll('a[href*="kanzashi"]').forEach(function(a){a.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','Lead',{content_name:'booking'});if(typeof gtag==='function')gtag('event','cta_click',{event_category:'booking',store:'薬院',page:'aio-men-yakuin',gender:'male'});});});
-document.querySelectorAll('a.line-link').forEach(function(a){a.addEventListener('click',function(){if(typeof fbq==='function')fbq('trackCustom','LineClick',{content_name:'line_question'});if(typeof gtag==='function')gtag('event','line_click',{event_category:'line',store:'薬院',page:'aio-men-yakuin'});});});
+document.querySelectorAll('a[href*="kanzashi"]').forEach(function(a){a.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','Lead',{content_name:'booking'});if(typeof gtag==='function')gtag('event','cta_click',{event_category:'booking',store:'薬院',page:'aio-men-yakuin',gender:'male',link_position:a.dataset.pos||''});});});
+document.querySelectorAll('a.line-link').forEach(function(a){a.addEventListener('click',function(){if(typeof fbq==='function')fbq('trackCustom','LineClick',{content_name:'line_question'});if(typeof gtag==='function')gtag('event','line_click',{event_category:'line',store:'薬院',page:'aio-men-yakuin',link_position:a.dataset.pos||''});});});
+</script>
+<script>
+(function(){
+  if(typeof window.gtag!=='function')return;
+  var P={store:'薬院',page:'aio-men-yakuin'};
+  function ev(n,x){var o={};for(var k in P)o[k]=P[k];for(var k2 in x||{})o[k2]=x[k2];window.gtag('event',n,o);}
+  var visibleMs=0,last=document.visibilityState==='visible'?Date.now():0,sent={};
+  function tick(){
+    if(document.visibilityState==='visible'){var n=Date.now();if(last)visibleMs+=n-last;last=n;}else{last=0;}
+    [10,30,60].forEach(function(t){if(!sent['t'+t]&&visibleMs>=t*1000){sent['t'+t]=1;ev('engaged_'+t+'s');}});
+  }
+  setInterval(tick,1000);
+  document.addEventListener('visibilitychange',function(){tick();last=document.visibilityState==='visible'?Date.now():0;});
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;if(h<=0)return;
+    var pct=window.scrollY/h*100;
+    [25,50,75,90].forEach(function(d){if(!sent['s'+d]&&pct>=d){sent['s'+d]=1;ev('scroll_depth',{percent:d});}});
+  },{passive:true});
+  var tr=document.getElementById('trial');
+  if(tr&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!sent.trial){sent.trial=1;ev('view_trial_section');o.disconnect();}});},{threshold:0.3}).observe(tr);}
+})();
 </script>
 </body>
 </html>
