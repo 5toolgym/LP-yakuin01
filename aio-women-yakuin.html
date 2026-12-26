@@ -24,7 +24,7 @@ html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-b
 </style>
 <style>img{max-width:100%}*{box-sizing:border-box}</style>
 </head>
-<body>
+<body style="padding-bottom:calc(80px + env(safe-area-inset-bottom))">
 <div style="font-family:var(--fm);color:#3B2A2A;background:#FFF7F2;max-width:480px;margin:0 auto;box-shadow:0 0 40px rgba(0,0,0,.08);overflow:hidden">
 
 <header style="background:#fff;border-bottom:3px solid #D81B60">
@@ -266,7 +266,7 @@ document.querySelectorAll('a.line-link').forEach(function(a){a.addEventListener(
   if(tr&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!sent.trial){sent.trial=1;ev('view_trial_section');o.disconnect();}});},{threshold:0.3}).observe(tr);}
 })();
 </script>
-<script>(function(){var b=document.getElementById('sticky-cta');var a=document.getElementById('access');function u(){var y=window.scrollY;var show=y>650;b.style.display=show?'block':'none';}window.addEventListener('scroll',u,{passive:true});u();})();</script>
+<script>(function(){var b=document.getElementById('sticky-cta');var a=document.getElementById('access');function u(){var y=window.scrollY;var show=true;b.style.display=show?'block':'none';}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 <script>document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open&&typeof gtag==='function')gtag('event','faq_open',{store:'薬院',page:'aio-women-yakuin',question:d.querySelector('summary').textContent});});});</script>
 <style>
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
@@ -320,5 +320,6 @@ document.querySelectorAll('a.line-link').forEach(function(a){a.addEventListener(
   nums.forEach(function(n){io3.observe(n.el);});
 })();
 </script>
+<script>document.querySelectorAll('a.anc').forEach(function(a){a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','anchor_click',{event_category:'nav',store:'薬院',page:'aio-women-yakuin',link_position:(a.getAttribute('href')||'').replace('#','')});});});</script>
 </body>
 </html>
